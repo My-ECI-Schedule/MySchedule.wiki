@@ -10,3 +10,4 @@ Es común ver en un grupo de amigos preguntar a uno de ellos que deberes deben h
 My ECI Schedule es una agenda virtual dirigida a estudiantes de la Escuela Colombiana de Ingeniería Julio Garavito con el propósito de comparar horarios entre amigos dentro de la página web. Esta agenda virtual ofrece la opción de crear tareas de forma compartida con los amigos que estén inscritos en la misma clase. Además permite la oportunidad de cruzar horarios permitiendo a los usuarios saber que espacios libres tienen sus amigos y poder reunirse con ellos.
 
 ## Historias de usuario. 
+https://trello.com/b/fHQLciar/my-eci-shedule
